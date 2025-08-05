@@ -4,4 +4,5 @@ from . import consumers
 
 URL_PATHS = [
     path("wss/test-socket/", consumers.TestSocketConsumer),
+    path("wss/long-run-task-socket/", consumers.LongRunTaskConsumer),
 ]
